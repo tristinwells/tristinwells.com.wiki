@@ -1,6 +1,5 @@
 Test Examples
 --------
-#####Creating User(Utils)
 ```
 def create_user (username=None):
     """Create a new test user."""
@@ -9,7 +8,6 @@ def create_user (username=None):
         email='{0}@blah.com'.format(random_alphanum())
     )
 ``` 
-#####Testing 
 ``` 
 """Make names relevant to what you are doing"""
 class BlogPostTest(TestCase):
