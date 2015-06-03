@@ -87,7 +87,6 @@ class BlogEntryManagerTest(TestCase):
 
     def test_create_blog_posts(self):
         # - get the user
-        # self.non_superuser()
         user = create_user(username=random_alphanum())
         # - get the number of current blog posts
         count_before = Entry.objects.filter(created_user=user).count()
