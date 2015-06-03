@@ -1,5 +1,6 @@
 Test Examples
 --------
+#####Creating a new user
 ```
 def create_user (username=None):
     """Create a new test user."""
@@ -8,6 +9,7 @@ def create_user (username=None):
         email='{0}@blah.com'.format(random_alphanum())
     )
 ``` 
+#####Testing if the user was created
 ``` 
 """Make names relevant to what you are doing"""
 class BlogPostTest(TestCase):
@@ -79,7 +81,7 @@ class Command(BaseCommand):
         )
         print('added 3 new blog entries for: {0}'.format(user.username))
 ```
-
+#####Testing if initial data was created
 ```
 class BlogEntryManagerTest(TestCase):
 
