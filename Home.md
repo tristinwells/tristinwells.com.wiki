@@ -99,7 +99,8 @@ class BlogEntryManagerTest(TestCase):
         count_after = Entry.objects.filter(created_user=user).count()
         self.assertEqual(count_after - count_before, 3)
 ```
-*Creates user using the `create_user()` and passes a random parameter for the name.
-*Then counts how many users are currently being used.
-*Then runs the custom command.
-*Then recounts the usernames and makes sure that three were added.
+* Creates user using the `create_user()` and passes a random parameter for the name.
+* Then counts how many users are currently being used.
+* Then runs the custom command.
+* Then recounts the usernames and makes sure that three were added.
+---
