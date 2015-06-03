@@ -103,4 +103,3 @@ class BlogEntryManagerTest(TestCase):
 * Then counts how many users are currently being used.
 * Then runs the custom command.
 * Then recounts the usernames and makes sure that three were added.
----
